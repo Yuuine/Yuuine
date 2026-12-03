@@ -1,5 +1,5 @@
 ## Activity
-![Yuuine's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Yuuine)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Yuuine&theme=radical)](https://github.com/Yuuine)
 
 ## Commits
 <picture>
@@ -27,5 +27,3 @@
 
 #### Other tools & Technologies
 ![Others](https://skillicons.dev/icons?i=git,github,markdown,vscode,idea,gitlab)
-
-
